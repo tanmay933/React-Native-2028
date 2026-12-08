@@ -1,0 +1,20 @@
+{
+  "name": "05-expense-assistant",
+  "version": "1.0.0",
+  "description": "Assignment 05 - AI Smart Expense Assistant",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "@langchain/core": "^0.3.42",
+    "@langchain/google-genai": "^0.2.4",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "langchain": "^0.3.19",
+    "zod": "^3.24.2"
+  }
+}

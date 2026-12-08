@@ -1,0 +1,18 @@
+{
+  "name": "02-interview-evaluator",
+  "version": "1.0.0",
+  "description": "Assignment 02 - AI Interview Feedback System",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.42",
+    "@langchain/google-genai": "^0.2.4",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "langchain": "^0.3.19"
+  }
+}
